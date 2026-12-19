@@ -65,6 +65,9 @@
         <a href="/ticket">
             <button>Take a Number</button>
         </a>
+        <p style="margin-top: 24px;">
+            <a href="/admin" style="color: #0f766e; text-decoration: none; font-size: 14px;">Staff: Open Admin →</a>
+        </p>
     </div>
 </body>
 

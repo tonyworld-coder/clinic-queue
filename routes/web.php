@@ -15,3 +15,27 @@ Route::get('/ticket', function () {
     ]);
     return view('ticket', ['ticket' => $ticket]);
 });
+
+Route::get('/admin', function () {
+    $serving = Ticket::where('status', 'serving')->first();
+    $waiting = Ticket::where('status', 'waiting')->count();
+    return view('admin', [
+        'serving' => $serving,
+        'waiting' => $waiting,
+    ]);
+});
+
+Route::post('/admin/next', function () {
+    Ticket::where('status', 'serving')
+        ->update(['status' => 'done']);
+
+    $next = Ticket::where('status', 'waiting')
+        ->orderBy('number')
+        ->first();
+
+    if ($next) {
+        $next->update(['status' => 'serving']);
+    }
+
+    return redirect('/admin');
+});

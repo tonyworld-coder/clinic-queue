@@ -1,7 +1,48 @@
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
+<a href="https://gi# Clinic Queue
+
+A simple clinic queue system built with Laravel. Patients take a numbered ticket, staff call the next patient from an admin page, and the queue is stored in a database.
+
+## Features
+
+- Take a Number: patient gets the next ticket number automatically
+- Tickets are saved in the database and count up: 1, 2, 3...
+- Admin page for staff: shows Now Serving and how many people are waiting
+- Call Next button: marks the current patient as done and calls the next waiting number
+- Clean, mobile-friendly UI for patients and staff
+
+## How It Works
+
+1. Patient opens the home page and clicks Take a Number
+2. System creates a ticket with status `waiting`
+3. Staff opens Admin and clicks Call Next
+4. Current ticket becomes `done`, next waiting ticket becomes `serving`
+
+Ticket statuses: `waiting` -> `serving` -> `done`
+
+## Pages
+
+| Page | URL | Who uses it |
+| --- | --- | --- |
+| Home | `/` | Patient |
+| Ticket | `/ticket` | Patient |
+| Admin | `/admin` | Staff |
+
+## Tech Stack
+
+- Laravel (PHP)
+- Blade templates
+- SQLite / MySQL database
+- HTML and CSS
+
+## Run Locally
+
+```bash
+composer install
+php artisan migrate
+php artisan servethub.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
 <a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
 <a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
 <a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>

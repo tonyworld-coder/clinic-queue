@@ -49,6 +49,24 @@ php artisan serve
 
 Then open `http://127.0.0.1:8000`
 
+## Runbook
+
+### Start of day
+1. Open `/display` on the waiting room screen
+2. Staff logs in at `/login`
+3. Click Reset Queue and confirm, numbering restarts at 1
+4. Patients take numbers from the home page `/`
+
+### During clinic
+1. Staff clicks Call Next when the doctor is ready
+2. Current ticket becomes `done`, next waiting ticket becomes `serving`
+3. Waiting room display updates automatically every 5 seconds
+
+### End of day
+1. Staff clicks Logout
+2. Admin page is protected again until next login
+
+
 ## Roadmap
 
 - [x] Waiting room display screen with auto-refresh

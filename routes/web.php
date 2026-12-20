@@ -48,3 +48,8 @@ Route::get('/display', function () {
         'waiting' => $waiting,
     ]);
 });
+
+Route::post('/admin/reset', function () {
+    Ticket::truncate();
+    return redirect('/admin');
+});

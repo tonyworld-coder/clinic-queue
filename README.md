@@ -10,6 +10,7 @@ A simple clinic queue system built with Laravel. Patients take a numbered ticket
 - Call Next button: marks the current patient as done and calls the next waiting number
 - Clean, mobile-friendly UI for patients and staff
 - Waiting room display: huge Now Serving number, auto-refreshes every 5 seconds
+- Reset Queue: staff can clear all tickets and restart numbering at 1 for a new day, with confirmation popup
 
 ## How It Works
 
@@ -48,6 +49,6 @@ Then open `http://127.0.0.1:8000`
 
 ## Roadmap
 
-- [ ] Reset queue for a new day
 - [ ] Staff login
 - [x] Waiting room display screen with auto-refresh
+- [x] Reset queue for a new day

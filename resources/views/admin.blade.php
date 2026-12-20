@@ -76,6 +76,15 @@
             @csrf
             <button>Call Next</button>
         </form>
+
+        <form method="POST" action="/admin/reset"
+            onsubmit="return confirm('Reset queue? All tickets will be deleted and numbering starts at 1.')">
+            @csrf
+            <button type="submit"
+                style="margin-top:15px; background:white; color:#dc2626; border:1px solid #dc2626; padding:10px 20px; border-radius:8px; cursor:pointer;">
+                Reset Queue
+            </button>
+        </form>
     </div>
     <div style="position:fixed; bottom:20px; left:0; right:0; text-align:center;">
         <a href="/">Home</a> |

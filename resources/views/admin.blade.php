@@ -85,6 +85,14 @@
                 Reset Queue
             </button>
         </form>
+
+        <form method="POST" action="/logout">
+            @csrf
+            <button type="submit"
+                style="margin-top:10px; background:none; color:#64748b; border:none; cursor:pointer; text-decoration:underline;">
+                Logout
+            </button>
+        </form>
     </div>
     <div style="position:fixed; bottom:20px; left:0; right:0; text-align:center;">
         <a href="/">Home</a> |

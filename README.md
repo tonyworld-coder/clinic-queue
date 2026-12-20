@@ -11,6 +11,7 @@ A simple clinic queue system built with Laravel. Patients take a numbered ticket
 - Clean, mobile-friendly UI for patients and staff
 - Waiting room display: huge Now Serving number, auto-refreshes every 5 seconds
 - Reset Queue: staff can clear all tickets and restart numbering at 1 for a new day, with confirmation popup
+- Staff login: admin, call next and reset are protected by password, with logout
 
 ## How It Works
 
@@ -29,6 +30,7 @@ Ticket statuses: `waiting` -> `serving` -> `done`
 | Ticket | `/ticket` | Patient |
 | Admin | `/admin` | Staff |
 | Display | `/display` | Waiting room |
+| Staff Login | `/login` | Staff enter password to access admin. Demo password: `clinic123` |
 
 ## Tech Stack
 
@@ -49,6 +51,6 @@ Then open `http://127.0.0.1:8000`
 
 ## Roadmap
 
-- [ ] Staff login
 - [x] Waiting room display screen with auto-refresh
 - [x] Reset queue for a new day
+- [x] Staff login

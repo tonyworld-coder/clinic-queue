@@ -17,6 +17,9 @@ Route::get('/ticket', function () {
 });
 
 Route::get('/admin', function () {
+    if (!session('staff')) {
+        return redirect('/login');
+    }
     $serving = Ticket::where('status', 'serving')->first();
     $waiting = Ticket::where('status', 'waiting')->count();
     return view('admin', [
@@ -26,6 +29,9 @@ Route::get('/admin', function () {
 });
 
 Route::post('/admin/next', function () {
+    if (!session('staff')) {
+        return redirect('/login');
+    }
     Ticket::where('status', 'serving')
         ->update(['status' => 'done']);
 
@@ -50,6 +56,26 @@ Route::get('/display', function () {
 });
 
 Route::post('/admin/reset', function () {
+    if (!session('staff')) {
+        return redirect('/login');
+    }
     Ticket::truncate();
     return redirect('/admin');
+});
+
+Route::get('/login', function () {
+    return view('login');
+});
+
+Route::post('/login', function () {
+    if (request('password') === 'clinic123') {
+        session(['staff' => true]);
+        return redirect('/admin');
+    }
+    return back()->with('error', 'Wrong password');
+});
+
+Route::post('/logout', function () {
+    session()->forget('staff');
+    return redirect('/');
 });

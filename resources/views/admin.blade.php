@@ -77,6 +77,10 @@
             <button>Call Next</button>
         </form>
     </div>
+    <div style="position:fixed; bottom:20px; left:0; right:0; text-align:center;">
+        <a href="/">Home</a> |
+        <a href="/display" target="_blank">Open Display</a>
+    </div>
 </body>
 
 </html>

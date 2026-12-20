@@ -39,3 +39,12 @@ Route::post('/admin/next', function () {
 
     return redirect('/admin');
 });
+
+Route::get('/display', function () {
+    $serving = Ticket::where('status', 'serving')->first();
+    $waiting = Ticket::where('status', 'waiting')->count();
+    return view('display', [
+        'serving' => $serving,
+        'waiting' => $waiting,
+    ]);
+});

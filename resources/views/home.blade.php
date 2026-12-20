@@ -69,6 +69,11 @@
             <a href="/admin" style="color: #0f766e; text-decoration: none; font-size: 14px;">Staff: Open Admin →</a>
         </p>
     </div>
+
+    <div style="position:fixed; bottom:20px; left:0; right:0; text-align:center;">
+        <a href="/display" target="_blank">Display</a>
+    </div>
+
 </body>
 
 </html>

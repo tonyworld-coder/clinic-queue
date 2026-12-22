@@ -72,3 +72,6 @@ Then open `http://127.0.0.1:8000`
 - [x] Waiting room display screen with auto-refresh
 - [x] Reset queue for a new day
 - [x] Staff login
+
+## Incident Runbook
+See [RUNBOOK.md](RUNBOOK.md) for incidents: display not updating, staff locked out, queue stuck, and 500 error.
